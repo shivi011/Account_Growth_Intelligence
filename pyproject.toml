@@ -1,0 +1,19 @@
+[project]
+name = "account-growth-intelligence"
+version = "0.1.0"
+description = "Multi-agent account growth intelligence application"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langgraph>=0.3.0",
+    "openai>=1.68.0",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+account-growth-intelligence = "account_growth_intelligence:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

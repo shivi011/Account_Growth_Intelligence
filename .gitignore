@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+Bank Strategy Agent.pdf
+Bank Strategy Agent v2.pdf
+tmp/
+plan.md
